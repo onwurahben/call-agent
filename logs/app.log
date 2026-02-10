@@ -1,0 +1,259 @@
+2026-02-10 15:18:29,837 - Graph - INFO - Creating agent graph definition.
+2026-02-10 15:18:29,846 - Main - INFO - Server starting up - warming up RAG service...
+2026-02-10 15:18:29,904 - RAG - INFO - Initializing Pinecone connection...
+2026-02-10 15:18:29,905 - RAG - INFO - Initializing FastEmbed local model (BAAI/bge-small-en-v1.5)...
+2026-02-10 15:18:32,610 - RAG - INFO - Warming up local FastEmbed model...
+2026-02-10 15:18:35,244 - RAG - INFO - Local index 'clinic-faqs-local' contains 8 vectors.
+2026-02-10 15:18:35,267 - Main - INFO - Services warmed up.
+2026-02-10 15:20:12,097 - Main - INFO - ============================================================
+2026-02-10 15:20:12,098 - Main - INFO - VAPI CUSTOM LLM REQUEST
+2026-02-10 15:20:12,098 - Main - INFO - ============================================================
+2026-02-10 15:20:12,099 - Main - INFO - Call ID: 019c47ec-101b-7338-a6f2-06cf68120e71 | Total messages: 2
+2026-02-10 15:20:12,099 - Main - INFO - User message: Hello.
+2026-02-10 15:20:12,110 - Orchestrator - INFO - run_conversation_turn: thread_id=019c47ec-101b-7338-a6f2-06cf68120e71
+2026-02-10 15:20:12,161 - Nodes - INFO - classify_intent: started
+2026-02-10 15:20:12,161 - Nodes - INFO - classify_intent: pre-fetching RAG search
+2026-02-10 15:20:12,162 - LLM - INFO - classify_user_intent: started
+2026-02-10 15:20:12,163 - LLM - INFO - Initializing Groq client (OpenAI-compatible).
+2026-02-10 15:20:12,170 - RAG - INFO - Local FastEmbed took 0.007s
+2026-02-10 15:20:12,728 - LLM - INFO - classify_user_intent: calling openai/gpt-oss-20b via Groq
+2026-02-10 15:20:14,507 - RAG - INFO - Pinecone Query took 2.336s
+2026-02-10 15:20:14,507 - RAG - INFO - RAG No Match: Max similarity 0.634 < 0.7
+2026-02-10 15:20:15,038 - Main - INFO - ============================================================
+2026-02-10 15:20:15,038 - Main - INFO - VAPI CUSTOM LLM REQUEST
+2026-02-10 15:20:15,039 - Main - INFO - ============================================================
+2026-02-10 15:20:15,039 - Main - INFO - Call ID: 019c47ec-101b-7338-a6f2-06cf68120e71 | Total messages: 2
+2026-02-10 15:20:15,040 - Main - INFO - User message: Hello. Hello.
+2026-02-10 15:20:15,041 - Orchestrator - INFO - run_conversation_turn: thread_id=019c47ec-101b-7338-a6f2-06cf68120e71
+2026-02-10 15:20:15,105 - Nodes - INFO - classify_intent: started
+2026-02-10 15:20:15,105 - Nodes - INFO - classify_intent: pre-fetching RAG search
+2026-02-10 15:20:15,106 - LLM - INFO - classify_user_intent: started
+2026-02-10 15:20:15,106 - LLM - INFO - classify_user_intent: calling openai/gpt-oss-20b via Groq
+2026-02-10 15:20:15,114 - RAG - INFO - Local FastEmbed took 0.008s
+2026-02-10 15:20:15,566 - RAG - INFO - Pinecone Query took 0.451s
+2026-02-10 15:20:15,567 - RAG - INFO - RAG No Match: Max similarity 0.605 < 0.7
+2026-02-10 15:20:15,589 - LLM - INFO - classify_user_intent: classified as greeting
+2026-02-10 15:20:15,590 - Nodes - INFO - classify_intent: intent=greeting
+2026-02-10 15:20:15,590 - Nodes - INFO - classify_intent: awaiting RAG task to prevent serialization error
+2026-02-10 15:20:15,593 - Nodes - INFO - handle_greeting: started
+2026-02-10 15:20:15,594 - Nodes - INFO - handle_greeting: done (history_len=1)
+2026-02-10 15:20:15,616 - Orchestrator - INFO - Assistant message: Hello! This is Daniel from FamilyHealth. How can I help you today?
+2026-02-10 15:20:15,617 - Orchestrator - INFO - run_conversation_turn: completed turn. yielded_any=True
+2026-02-10 15:20:24,235 - Main - INFO - ============================================================
+2026-02-10 15:20:24,235 - Main - INFO - VAPI CUSTOM LLM REQUEST
+2026-02-10 15:20:24,236 - Main - INFO - ============================================================
+2026-02-10 15:20:24,236 - Main - INFO - Call ID: 019c47ec-101b-7338-a6f2-06cf68120e71 | Total messages: 4
+2026-02-10 15:20:24,237 - Main - INFO - User message: To book an appointment.
+2026-02-10 15:20:24,238 - Orchestrator - INFO - run_conversation_turn: thread_id=019c47ec-101b-7338-a6f2-06cf68120e71
+2026-02-10 15:20:24,283 - Nodes - INFO - classify_intent: started
+2026-02-10 15:20:24,284 - Nodes - INFO - classify_intent: pre-fetching RAG search
+2026-02-10 15:20:24,285 - LLM - INFO - classify_user_intent: started
+2026-02-10 15:20:24,285 - LLM - INFO - classify_user_intent: calling openai/gpt-oss-20b via Groq
+2026-02-10 15:20:24,292 - RAG - INFO - Local FastEmbed took 0.007s
+2026-02-10 15:20:24,806 - RAG - INFO - Pinecone Query took 0.513s
+2026-02-10 15:20:24,806 - RAG - INFO - RAG Success: Similarity 0.776 in 0.521s
+2026-02-10 15:20:25,579 - LLM - INFO - classify_user_intent: classified as book_appointment
+2026-02-10 15:20:25,579 - Nodes - INFO - classify_intent: intent=book_appointment
+2026-02-10 15:20:25,580 - Nodes - INFO - classify_intent: awaiting RAG task to prevent serialization error
+2026-02-10 15:20:25,582 - Nodes - INFO - capture_details: started
+2026-02-10 15:20:25,582 - LLM - INFO - extract_patient_details: start
+2026-02-10 15:20:25,583 - LLM - INFO - extract_patient_details: calling openai/gpt-oss-20b via Groq
+2026-02-10 15:20:26,133 - LLM - INFO - extract_patient_details: extracted fields present? name=False time=False phone=False email=False date=False type=False
+2026-02-10 15:20:26,133 - Nodes - INFO - capture_details: missing ['name', 'date', 'time', 'appointment type']
+2026-02-10 15:20:26,134 - Nodes - INFO - capture_details: extracted name=False time=False phone=False email=False date=False type=False
+2026-02-10 15:20:26,146 - Orchestrator - INFO - Assistant message: I still need your name, date, time, appointment type. Could you provide that?
+2026-02-10 15:20:26,147 - Orchestrator - INFO - run_conversation_turn: completed turn. yielded_any=True
+2026-02-10 15:20:40,166 - Main - INFO - ============================================================
+2026-02-10 15:20:40,167 - Main - INFO - VAPI CUSTOM LLM REQUEST
+2026-02-10 15:20:40,167 - Main - INFO - ============================================================
+2026-02-10 15:20:40,168 - Main - INFO - Call ID: 019c47ec-101b-7338-a6f2-06cf68120e71 | Total messages: 6
+2026-02-10 15:20:40,168 - Main - INFO - User message: My name is Ben. Date is twenty second of February. Time is nine AM.
+2026-02-10 15:20:40,170 - Orchestrator - INFO - run_conversation_turn: thread_id=019c47ec-101b-7338-a6f2-06cf68120e71
+2026-02-10 15:20:40,215 - Nodes - INFO - classify_intent: started
+2026-02-10 15:20:40,216 - Nodes - INFO - classify_intent: pre-fetching RAG search
+2026-02-10 15:20:40,216 - LLM - INFO - classify_user_intent: started
+2026-02-10 15:20:40,217 - LLM - INFO - classify_user_intent: calling openai/gpt-oss-20b via Groq
+2026-02-10 15:20:40,228 - RAG - INFO - Local FastEmbed took 0.012s
+2026-02-10 15:20:40,706 - RAG - INFO - Pinecone Query took 0.477s
+2026-02-10 15:20:40,706 - RAG - INFO - RAG No Match: Max similarity 0.602 < 0.7
+2026-02-10 15:20:43,755 - Main - INFO - ============================================================
+2026-02-10 15:20:43,756 - Main - INFO - VAPI CUSTOM LLM REQUEST
+2026-02-10 15:20:43,756 - Main - INFO - ============================================================
+2026-02-10 15:20:43,756 - Main - INFO - Call ID: 019c47ec-101b-7338-a6f2-06cf68120e71 | Total messages: 6
+2026-02-10 15:20:43,757 - Main - INFO - User message: My name is Ben. Date is twenty second of February. Time is nine AM. appointment type as seat cleaning.
+2026-02-10 15:20:43,758 - Orchestrator - INFO - run_conversation_turn: thread_id=019c47ec-101b-7338-a6f2-06cf68120e71
+2026-02-10 15:20:43,805 - Nodes - INFO - classify_intent: started
+2026-02-10 15:20:43,806 - Nodes - INFO - classify_intent: pre-fetching RAG search
+2026-02-10 15:20:43,806 - LLM - INFO - classify_user_intent: started
+2026-02-10 15:20:43,807 - LLM - INFO - classify_user_intent: calling openai/gpt-oss-20b via Groq
+2026-02-10 15:20:43,821 - RAG - INFO - Local FastEmbed took 0.014s
+2026-02-10 15:20:44,266 - RAG - INFO - Pinecone Query took 0.445s
+2026-02-10 15:20:44,267 - RAG - INFO - RAG No Match: Max similarity 0.690 < 0.7
+2026-02-10 15:20:44,989 - LLM - INFO - classify_user_intent: classified as book_appointment
+2026-02-10 15:20:44,990 - Nodes - INFO - classify_intent: intent=book_appointment
+2026-02-10 15:20:44,990 - Nodes - INFO - classify_intent: awaiting RAG task to prevent serialization error
+2026-02-10 15:20:44,993 - Nodes - INFO - capture_details: started
+2026-02-10 15:20:44,993 - LLM - INFO - extract_patient_details: start
+2026-02-10 15:20:44,994 - LLM - INFO - extract_patient_details: calling openai/gpt-oss-20b via Groq
+2026-02-10 15:20:45,988 - LLM - INFO - extract_patient_details: extracted fields present? name=True time=True phone=False email=False date=True type=True
+2026-02-10 15:20:45,989 - Nodes - INFO - capture_details: all details captured
+2026-02-10 15:20:45,989 - Nodes - INFO - capture_details: extracted name=True time=True phone=False email=False date=True type=True
+2026-02-10 15:20:45,991 - Nodes - INFO - check_availability: started
+2026-02-10 15:20:48,628 - Nodes - INFO - check_availability: found 3 slots
+2026-02-10 15:20:48,652 - Orchestrator - INFO - Assistant message: I have openings for a seat cleaning on February 22nd, 2026 at 9 AM, 10:30 AM, 2 PM. Which time works best for you?
+2026-02-10 15:20:48,653 - Orchestrator - INFO - run_conversation_turn: completed turn. yielded_any=True
+2026-02-10 15:21:02,525 - Main - INFO - ============================================================
+2026-02-10 15:21:02,526 - Main - INFO - VAPI CUSTOM LLM REQUEST
+2026-02-10 15:21:02,526 - Main - INFO - ============================================================
+2026-02-10 15:21:02,527 - Main - INFO - Call ID: 019c47ec-101b-7338-a6f2-06cf68120e71 | Total messages: 8
+2026-02-10 15:21:02,527 - Main - INFO - User message: nine AM
+2026-02-10 15:21:02,529 - Orchestrator - INFO - run_conversation_turn: thread_id=019c47ec-101b-7338-a6f2-06cf68120e71
+2026-02-10 15:21:02,579 - Nodes - INFO - classify_intent: started
+2026-02-10 15:21:02,580 - Nodes - INFO - classify_intent: pre-fetching RAG search
+2026-02-10 15:21:02,581 - LLM - INFO - classify_user_intent: started
+2026-02-10 15:21:02,581 - LLM - INFO - classify_user_intent: calling openai/gpt-oss-20b via Groq
+2026-02-10 15:21:02,587 - RAG - INFO - Local FastEmbed took 0.006s
+2026-02-10 15:21:02,936 - RAG - INFO - Pinecone Query took 0.349s
+2026-02-10 15:21:02,937 - RAG - INFO - RAG No Match: Max similarity 0.666 < 0.7
+2026-02-10 15:21:03,319 - LLM - INFO - classify_user_intent: classified as book_appointment
+2026-02-10 15:21:03,320 - Nodes - INFO - classify_intent: intent=book_appointment
+2026-02-10 15:21:03,320 - Nodes - INFO - classify_intent: awaiting RAG task to prevent serialization error
+2026-02-10 15:21:03,323 - Nodes - INFO - confirm_appointment: started
+2026-02-10 15:21:06,018 - Nodes - INFO - confirm_appointment: booking complete - event_id: nod8prtrgpjjo8ie560b23qfv0
+2026-02-10 15:21:06,042 - Orchestrator - INFO - Assistant message: Your appointment has been booked successfully!
+Patient Name: Ben
+Date: February 22nd, 2026
+Time: 9am
+Type: seat cleaning
+
+Is there anything else I can help you with?
+2026-02-10 15:21:06,043 - Orchestrator - INFO - run_conversation_turn: completed turn. yielded_any=True
+2026-02-10 15:21:21,747 - Main - INFO - ============================================================
+2026-02-10 15:21:21,747 - Main - INFO - VAPI CUSTOM LLM REQUEST
+2026-02-10 15:21:21,748 - Main - INFO - ============================================================
+2026-02-10 15:21:21,748 - Main - INFO - Call ID: 019c47ec-101b-7338-a6f2-06cf68120e71 | Total messages: 10
+2026-02-10 15:21:21,749 - Main - INFO - User message: Hello?
+2026-02-10 15:21:21,750 - Orchestrator - INFO - run_conversation_turn: thread_id=019c47ec-101b-7338-a6f2-06cf68120e71
+2026-02-10 15:21:21,794 - Nodes - INFO - classify_intent: started
+2026-02-10 15:21:21,795 - Nodes - INFO - classify_intent: pre-fetching RAG search
+2026-02-10 15:21:21,795 - LLM - INFO - classify_user_intent: started
+2026-02-10 15:21:21,796 - LLM - INFO - classify_user_intent: calling openai/gpt-oss-20b via Groq
+2026-02-10 15:21:21,803 - RAG - INFO - Local FastEmbed took 0.007s
+2026-02-10 15:21:22,367 - RAG - INFO - Pinecone Query took 0.563s
+2026-02-10 15:21:22,367 - RAG - INFO - RAG No Match: Max similarity 0.686 < 0.7
+2026-02-10 15:21:22,752 - LLM - INFO - classify_user_intent: classified as greeting
+2026-02-10 15:21:22,753 - Nodes - INFO - classify_intent: intent=greeting
+2026-02-10 15:21:22,753 - Nodes - INFO - classify_intent: awaiting RAG task to prevent serialization error
+2026-02-10 15:21:22,757 - Nodes - INFO - handle_greeting: started
+2026-02-10 15:21:22,757 - Nodes - INFO - handle_greeting: done (history_len=5)
+2026-02-10 15:21:22,780 - Orchestrator - INFO - Assistant message: Hi! I'm still here. How else can I help you?
+2026-02-10 15:21:22,781 - Orchestrator - INFO - run_conversation_turn: completed turn. yielded_any=True
+2026-02-10 15:21:24,097 - Main - INFO - ============================================================
+2026-02-10 15:21:24,097 - Main - INFO - VAPI CUSTOM LLM REQUEST
+2026-02-10 15:21:24,098 - Main - INFO - ============================================================
+2026-02-10 15:21:24,098 - Main - INFO - Call ID: 019c47ec-101b-7338-a6f2-06cf68120e71 | Total messages: 10
+2026-02-10 15:21:24,098 - Main - INFO - User message: Hello? Hello?
+2026-02-10 15:21:24,100 - Orchestrator - INFO - run_conversation_turn: thread_id=019c47ec-101b-7338-a6f2-06cf68120e71
+2026-02-10 15:21:24,147 - Nodes - INFO - classify_intent: started
+2026-02-10 15:21:24,148 - Nodes - INFO - classify_intent: pre-fetching RAG search
+2026-02-10 15:21:24,148 - LLM - INFO - classify_user_intent: started
+2026-02-10 15:21:24,149 - LLM - INFO - classify_user_intent: calling openai/gpt-oss-20b via Groq
+2026-02-10 15:21:24,155 - RAG - INFO - Local FastEmbed took 0.007s
+2026-02-10 15:21:24,666 - RAG - INFO - Pinecone Query took 0.510s
+2026-02-10 15:21:24,667 - RAG - INFO - RAG No Match: Max similarity 0.680 < 0.7
+2026-02-10 15:21:24,742 - LLM - INFO - classify_user_intent: classified as greeting
+2026-02-10 15:21:24,742 - Nodes - INFO - classify_intent: intent=greeting
+2026-02-10 15:21:24,742 - Nodes - INFO - classify_intent: awaiting RAG task to prevent serialization error
+2026-02-10 15:21:24,745 - Nodes - INFO - handle_greeting: started
+2026-02-10 15:21:24,745 - Nodes - INFO - handle_greeting: done (history_len=6)
+2026-02-10 15:21:24,769 - Orchestrator - INFO - Assistant message: Hi! I'm still here. How else can I help you?
+2026-02-10 15:21:24,770 - Orchestrator - INFO - run_conversation_turn: completed turn. yielded_any=True
+2026-02-10 15:21:33,305 - Main - INFO - ============================================================
+2026-02-10 15:21:33,305 - Main - INFO - VAPI CUSTOM LLM REQUEST
+2026-02-10 15:21:33,306 - Main - INFO - ============================================================
+2026-02-10 15:21:33,306 - Main - INFO - Call ID: 019c47ec-101b-7338-a6f2-06cf68120e71 | Total messages: 14
+2026-02-10 15:21:33,306 - Main - INFO - User message: Do you accept children?
+2026-02-10 15:21:33,308 - Orchestrator - INFO - run_conversation_turn: thread_id=019c47ec-101b-7338-a6f2-06cf68120e71
+2026-02-10 15:21:33,357 - Nodes - INFO - classify_intent: started
+2026-02-10 15:21:33,358 - Nodes - INFO - classify_intent: pre-fetching RAG search
+2026-02-10 15:21:33,358 - LLM - INFO - classify_user_intent: started
+2026-02-10 15:21:33,359 - LLM - INFO - classify_user_intent: calling openai/gpt-oss-20b via Groq
+2026-02-10 15:21:33,368 - RAG - INFO - Local FastEmbed took 0.009s
+2026-02-10 15:21:33,707 - RAG - INFO - Pinecone Query took 0.338s
+2026-02-10 15:21:33,707 - RAG - INFO - RAG Success: Similarity 0.802 in 0.348s
+2026-02-10 15:21:34,111 - LLM - INFO - classify_user_intent: classified as ask_faq
+2026-02-10 15:21:34,112 - Nodes - INFO - classify_intent: intent=ask_faq
+2026-02-10 15:21:34,112 - Nodes - INFO - classify_intent: awaiting RAG task to prevent serialization error
+2026-02-10 15:21:34,114 - Nodes - INFO - route_to_rag: started
+2026-02-10 15:21:34,121 - RAG - INFO - Local FastEmbed took 0.006s
+2026-02-10 15:21:34,457 - RAG - INFO - Pinecone Query took 0.335s
+2026-02-10 15:21:34,457 - RAG - INFO - RAG Success: Similarity 0.802 in 0.342s
+2026-02-10 15:21:34,458 - Nodes - INFO - route_to_rag: returned answer from knowledge base
+2026-02-10 15:21:34,481 - Orchestrator - INFO - Assistant message: Yes, we see patients of all ages, from young children to seniors. Our team is experienced in making dental visits comfortable for kids.
+2026-02-10 15:21:34,482 - Orchestrator - INFO - run_conversation_turn: completed turn. yielded_any=True
+2026-02-10 15:21:46,162 - Main - INFO - ============================================================
+2026-02-10 15:21:46,163 - Main - INFO - VAPI CUSTOM LLM REQUEST
+2026-02-10 15:21:46,163 - Main - INFO - ============================================================
+2026-02-10 15:21:46,163 - Main - INFO - Call ID: 019c47ec-101b-7338-a6f2-06cf68120e71 | Total messages: 16
+2026-02-10 15:21:46,164 - Main - INFO - User message: What is your name again?
+2026-02-10 15:21:46,165 - Orchestrator - INFO - run_conversation_turn: thread_id=019c47ec-101b-7338-a6f2-06cf68120e71
+2026-02-10 15:21:46,214 - Nodes - INFO - classify_intent: started
+2026-02-10 15:21:46,214 - Nodes - INFO - classify_intent: pre-fetching RAG search
+2026-02-10 15:21:46,215 - LLM - INFO - classify_user_intent: started
+2026-02-10 15:21:46,215 - LLM - INFO - classify_user_intent: calling openai/gpt-oss-20b via Groq
+2026-02-10 15:21:46,225 - RAG - INFO - Local FastEmbed took 0.010s
+2026-02-10 15:21:46,587 - RAG - INFO - Pinecone Query took 0.362s
+2026-02-10 15:21:46,588 - RAG - INFO - RAG No Match: Max similarity 0.652 < 0.7
+2026-02-10 15:21:47,017 - LLM - INFO - classify_user_intent: classified as clarify
+2026-02-10 15:21:47,018 - Nodes - INFO - classify_intent: intent=clarify
+2026-02-10 15:21:47,018 - Nodes - INFO - classify_intent: awaiting RAG task to prevent serialization error
+2026-02-10 15:21:47,021 - Nodes - INFO - ask_for_clarification: started
+2026-02-10 15:21:47,021 - LLM - INFO - generate_reply: start
+2026-02-10 15:21:47,022 - LLM - INFO - generate_reply: calling openai/gpt-oss-20b via Groq
+2026-02-10 15:21:47,676 - LLM - INFO - generate_reply: success (reply_len=126)
+2026-02-10 15:21:47,677 - Nodes - INFO - ask_for_clarification: clarification requested
+2026-02-10 15:21:47,701 - Orchestrator - INFO - run_conversation_turn: completed turn. yielded_any=True
+2026-02-10 15:22:01,120 - Main - INFO - ============================================================
+2026-02-10 15:22:01,120 - Main - INFO - VAPI CUSTOM LLM REQUEST
+2026-02-10 15:22:01,121 - Main - INFO - ============================================================
+2026-02-10 15:22:01,121 - Main - INFO - Call ID: 019c47ec-101b-7338-a6f2-06cf68120e71 | Total messages: 18
+2026-02-10 15:22:01,121 - Main - INFO - User message: What is your name?
+2026-02-10 15:22:01,123 - Orchestrator - INFO - run_conversation_turn: thread_id=019c47ec-101b-7338-a6f2-06cf68120e71
+2026-02-10 15:22:01,167 - Nodes - INFO - classify_intent: started
+2026-02-10 15:22:01,167 - Nodes - INFO - classify_intent: pre-fetching RAG search
+2026-02-10 15:22:01,168 - LLM - INFO - classify_user_intent: started
+2026-02-10 15:22:01,168 - LLM - INFO - classify_user_intent: calling openai/gpt-oss-20b via Groq
+2026-02-10 15:22:01,175 - RAG - INFO - Local FastEmbed took 0.007s
+2026-02-10 15:22:01,597 - RAG - INFO - Pinecone Query took 0.421s
+2026-02-10 15:22:01,597 - RAG - INFO - RAG Success: Similarity 0.740 in 0.429s
+2026-02-10 15:22:02,456 - LLM - INFO - classify_user_intent: classified as clarify
+2026-02-10 15:22:02,456 - Nodes - INFO - classify_intent: intent=clarify
+2026-02-10 15:22:02,456 - Nodes - INFO - classify_intent: awaiting RAG task to prevent serialization error
+2026-02-10 15:22:02,459 - Nodes - INFO - ask_for_clarification: started
+2026-02-10 15:22:02,459 - LLM - INFO - generate_reply: start
+2026-02-10 15:22:02,460 - LLM - INFO - generate_reply: calling openai/gpt-oss-20b via Groq
+2026-02-10 15:22:03,200 - LLM - INFO - generate_reply: success (reply_len=161)
+2026-02-10 15:22:03,200 - Nodes - INFO - ask_for_clarification: clarification requested
+2026-02-10 15:22:03,223 - Orchestrator - INFO - run_conversation_turn: completed turn. yielded_any=True
+2026-02-10 15:22:17,326 - Main - INFO - ============================================================
+2026-02-10 15:22:17,326 - Main - INFO - VAPI CUSTOM LLM REQUEST
+2026-02-10 15:22:17,327 - Main - INFO - ============================================================
+2026-02-10 15:22:17,327 - Main - INFO - Call ID: 019c47ec-101b-7338-a6f2-06cf68120e71 | Total messages: 20
+2026-02-10 15:22:17,327 - Main - INFO - User message: Are you Maya or Daniel?
+2026-02-10 15:22:17,329 - Orchestrator - INFO - run_conversation_turn: thread_id=019c47ec-101b-7338-a6f2-06cf68120e71
+2026-02-10 15:22:17,375 - Nodes - INFO - classify_intent: started
+2026-02-10 15:22:17,376 - Nodes - INFO - classify_intent: pre-fetching RAG search
+2026-02-10 15:22:17,376 - LLM - INFO - classify_user_intent: started
+2026-02-10 15:22:17,376 - LLM - INFO - classify_user_intent: calling openai/gpt-oss-20b via Groq
+2026-02-10 15:22:17,383 - RAG - INFO - Local FastEmbed took 0.007s
+2026-02-10 15:22:17,867 - RAG - INFO - Pinecone Query took 0.483s
+2026-02-10 15:22:17,867 - RAG - INFO - RAG No Match: Max similarity 0.612 < 0.7
+2026-02-10 15:22:18,252 - LLM - INFO - classify_user_intent: classified as clarify
+2026-02-10 15:22:18,253 - Nodes - INFO - classify_intent: intent=clarify
+2026-02-10 15:22:18,254 - Nodes - INFO - classify_intent: awaiting RAG task to prevent serialization error
+2026-02-10 15:22:18,256 - Nodes - INFO - ask_for_clarification: started
+2026-02-10 15:22:18,256 - LLM - INFO - generate_reply: start
+2026-02-10 15:22:18,257 - LLM - INFO - generate_reply: calling openai/gpt-oss-20b via Groq
+2026-02-10 15:22:19,661 - LLM - INFO - generate_reply: success (reply_len=164)
+2026-02-10 15:22:19,662 - Nodes - INFO - ask_for_clarification: clarification requested
+2026-02-10 15:22:19,683 - Orchestrator - INFO - run_conversation_turn: completed turn. yielded_any=True

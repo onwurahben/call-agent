@@ -1,0 +1,90 @@
+[
+  {
+    "question": "What are your office hours?",
+    "answer": "We're open Monday through Friday, 9 AM to 5 PM. We're closed on weekends and major holidays.",
+    "category": "general",
+    "keywords": [
+      "hours",
+      "open",
+      "schedule",
+      "time"
+    ]
+  },
+  {
+    "question": "Do you accept insurance?",
+    "answer": "Yes, we accept most major dental insurance plans including Delta Dental, Cigna, Aetna, and MetLife. Please call us to verify your specific plan coverage.",
+    "category": "billing",
+    "keywords": [
+      "insurance",
+      "coverage",
+      "payment",
+      "plans"
+    ]
+  },
+  {
+    "question": "What services do you offer?",
+    "answer": "We offer comprehensive dental services including routine cleanings, fillings, crowns, root canals, extractions, teeth whitening, and cosmetic dentistry.",
+    "category": "services",
+    "keywords": [
+      "services",
+      "procedures",
+      "treatment",
+      "dental"
+    ]
+  },
+  {
+    "question": "Where are you located?",
+    "answer": "Our office is located at 123 Main Street, Suite 200, Downtown. There's plenty of free parking available in the building garage.",
+    "category": "general",
+    "keywords": [
+      "location",
+      "address",
+      "parking",
+      "directions"
+    ]
+  },
+  {
+    "question": "Do you offer emergency appointments?",
+    "answer": "Yes, we reserve time slots each day for dental emergencies. If you have a dental emergency, please call us immediately and we'll do our best to see you the same day.",
+    "category": "appointments",
+    "keywords": [
+      "emergency",
+      "urgent",
+      "same day",
+      "pain"
+    ]
+  },
+  {
+    "question": "How do I prepare for my first visit?",
+    "answer": "Please arrive 15 minutes early to complete paperwork. Bring your insurance card, photo ID, and a list of any medications you're currently taking.",
+    "category": "appointments",
+    "keywords": [
+      "first visit",
+      "new patient",
+      "paperwork",
+      "preparation"
+    ]
+  },
+  {
+    "question": "What is your cancellation policy?",
+    "answer": "We require at least 24 hours notice for cancellations or rescheduling. This allows us to offer the time slot to other patients who may need it.",
+    "category": "appointments",
+    "keywords": [
+      "cancel",
+      "reschedule",
+      "policy",
+      "notice"
+    ]
+  },
+  {
+    "question": "Do you see children?",
+    "answer": "Yes, we see patients of all ages, from young children to seniors. Our team is experienced in making dental visits comfortable for kids.",
+    "category": "general",
+    "keywords": [
+      "children",
+      "kids",
+      "pediatric",
+      "family"
+    ]
+  }
+]

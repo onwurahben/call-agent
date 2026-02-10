@@ -1,0 +1,36 @@
+fastapi
+uvicorn
+pydantic-settings
+langgraph
+pydantic>=2.0
+httpx
+baml-py
+redis
+pinecone-client
+openai
+python-dotenv
+docker
+
+# LangChain for RAG
+langchain
+langchain-openai
+langchain-pinecone
+langchain-community
+
+# Google Calendar API
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+
+# Supabase
+supabase
+
+# Local Embeddings
+fastembed
+
+# Date parsing
+python-dateutil
+
+# LangGraph Persistence
+langgraph-checkpoint-sqlite
+aiosqlite
